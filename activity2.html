@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+<title>Mapping</title>
+</head>
+<body>
+    <p>Multiply every element in the array by 10</p>
+    <p id="number"></p>
+    <p id="result"></p>
+    <script>
+        var numbers=[9,34,103, 8042]
+        document.getElementById("number").innerHTML=numbers
+        function array_mapping(num){
+               return num*10
+        }
+        var new_array= numbers.map(array_mapping)
+        document.getElementById("result").innerHTML=new_array
+    </script>
+</body>
+</html>

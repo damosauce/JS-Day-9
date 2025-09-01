@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Javascript array Sort</title>
+</head>
+<body>
+    <h2>Javascript array Sort</h2>
+    <p>Click a button to sort</p>
+    <button onclick="ascending()">Ascending order</button>
+    <button onclick="descending()">Descending order</button>
+    <p id="result"></p>
+    <script>
+        var points=[40,10,60,90,50,20,67,25]
+        document.getElementById("result").innerHTML=points
+        function ascending(){
+            points.sort(function(a,b){return a-b})
+            document.getElementById("result").innerHTML=points
+        }
+         function descending(){
+            points.sort(function(a,b){return b-a})
+            document.getElementById("result").innerHTML=points
+        }
+    </script>
+</body>
+</html>
